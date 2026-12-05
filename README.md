@@ -1,6 +1,8 @@
 # Rebound: a self-funding liquidation shield on Reactive Omni
 
-**Track:** Every Second Counts · **Networks:** Reactive Lasna + Base Sepolia (+ Ethereum Sepolia as a lead feed) · **Live dashboard:** [tryrebound.omthanage.dev](https://tryrebound.omthanage.dev/) ([`dashboard/`](dashboard/))
+**Track:** Every Second Counts · **Networks:** Reactive Lasna + Base Sepolia (+ Ethereum Sepolia as a lead feed) · **Live dashboard:** [tryrebound.omthanage.dev](https://tryrebound.omthanage.dev/) ([`dashboard/`](dashboard/)) · **Demo video:** [YouTube, 2:27](https://www.youtube.com/watch?v=ha5QZj-5k9o)
+
+[![Watch the Rebound demo](https://img.youtube.com/vi/ha5QZj-5k9o/maxresdefault.jpg)](https://www.youtube.com/watch?v=ha5QZj-5k9o)
 
 When a borrower's collateral price drops, an Aave-style loan can be liquidated in the same block: the liquidator
 takes a bonus (5% on WETH in Aave V3). Rebound watches the price feed itself through a Reactive contract and acts
@@ -381,7 +383,7 @@ for new blocks; if Blockscout fails, it reads up to a day over RPC and says whic
 | Public repository | this repository (MIT licence for our code; libraries keep their own) |
 | Deployed contract addresses | [Deployed contracts](#deployed-contracts), all source-verified |
 | Transaction hashes for the full loop, origin event to callback | [Full-loop transactions](#full-loop-transactions-origin-event--callback) |
-| Demo video under three minutes | link to be added |
+| Demo video under three minutes | [youtube.com/watch?v=ha5QZj-5k9o](https://www.youtube.com/watch?v=ha5QZj-5k9o) (2:27) |
 | Track: Every Second Counts on Base Sepolia | Reactive Lasna + Base Sepolia; latency in [Measured on live testnets](#measured-on-live-testnets) |
 | Built during the event | every commit is from November 2026, inside the event; `forge-std` and `reactive-lib-omni` are dependencies |
 | Timestamps, not block counts, for timers on Base | the shield's 10 s cooldown, the 60 s pending timeout and DemoLoan's 60 s cooldown use timestamps |
